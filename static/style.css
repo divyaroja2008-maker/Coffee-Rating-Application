@@ -1,0 +1,145 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f8f3ed;
+    color: #3e2723;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #3e2723, #795548);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 16px;
+    color: #f5e6d3;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.welcome h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #795548;
+}
+
+.coffee-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.coffee-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(62, 39, 35, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #eaded2;
+}
+
+.coffee-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(62, 39, 35, 0.16);
+}
+
+.coffee-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.coffee-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.coffee-card p {
+    color: #795548;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.vote-count {
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #6d4c41;
+}
+
+.vote-btn {
+    background: #795548;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s;
+}
+
+.vote-btn:hover {
+    background: #3e2723;
+}
+
+.vote-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.coffee-card.leader {
+    border: 2px solid #d49b35;
+    background: #fffaf0;
+}
+
+.leader-label {
+    display: inline-block;
+    background: #d49b35;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #795548;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+}
