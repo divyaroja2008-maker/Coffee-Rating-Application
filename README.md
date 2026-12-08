@@ -78,3 +78,6 @@ SQLite stores coffee item names and vote counts. Votes remain saved after restar
 ## Author
 
 Developed as a Virtual Works Internship Task.
+## 📸 Application Screenshot
+
+![Coffee Rating Application](coffee-rating-screenshot.png)
