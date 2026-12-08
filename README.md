@@ -1,5 +1,8 @@
-
 # ☕ Coffee Rating Application
+
+🌐 **Live Demo:** https://coffee-rating-application-x38l.onrender.com
+
+💻 **GitHub Repository:** https://github.com/divyaroja2008-maker/Coffee-Rating-Application# ☕ Coffee Rating Application
 
 A simple coffee voting application built using Python, Flask, SQLite, HTML, CSS and JavaScript.
 
