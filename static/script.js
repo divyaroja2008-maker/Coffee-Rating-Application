@@ -1,6 +1,8 @@
 
 const coffeeList = document.getElementById("coffee-list");
 
+const API_URL = "https://coffee-rating-application-x38l.onrender.com";
+
 const coffeeIcons = {
     "Cappuccino": "☕",
     "Latte": "🥛",
@@ -11,18 +13,18 @@ const coffeeIcons = {
 
 async function loadCoffees() {
     try {
-        const response = await fetch("/items");
+        const response = await fetch(`${API_URL}/items`);
 
         if (!response.ok) {
             throw new Error("Unable to load coffee items");
         }
 
         const coffees = await response.json();
-
         displayCoffees(coffees);
 
     } catch (error) {
-        coffeeList.innerHTML = "<p>Unable to load coffees. Please try again.</p>";
+        coffeeList.innerHTML =
+            "<p>Unable to load coffees. Please try again.</p>";
         console.error(error);
     }
 }
@@ -35,7 +37,8 @@ function displayCoffees(coffees) {
         : 0;
 
     coffees.forEach(coffee => {
-        const isLeader = coffee.votes === highestVotes && highestVotes > 0;
+        const isLeader =
+            coffee.votes === highestVotes && highestVotes > 0;
 
         const card = document.createElement("div");
         card.className = "coffee-card";
@@ -75,7 +78,7 @@ function displayCoffees(coffees) {
 
             try {
                 const response = await fetch(
-                    `/items/${coffee.id}/vote`,
+                    `${API_URL}/items/${coffee.id}/vote`,
                     { method: "POST" }
                 );
 
